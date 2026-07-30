@@ -19,7 +19,15 @@
 
 ## [🗒️DEV Log](https://styughjvbn.github.io/blog/) 
 
-[Project Demo](https://styughjvbn.github.io/blog/demo/)
+<a href="https://styughjvbn.github.io/blog/demo/">
+    <img height="350px" alt="프로젝트 DEMOs" src="https://github.com/user-attachments/assets/de8b9fd2-75cb-4b84-89aa-7f1df092a2a8" />
+</a>
+
+## 📁 Portfolio
+
+<a href="https://www.figma.com/deck/wqxXpLSHkDtOAM4NXbChVD">
+    <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=Figma&logoColor=white">
+</a>
 
 ## 📞Contact
 
