@@ -6,7 +6,7 @@
 
 ## 🌱 운영 중인 프로젝트
 
-### [sjw-space · 농장 관리 시스템](https://github.com/sjw-space)
+### [sjw-space](https://github.com/sjw-space)
 
 실제 농장에서 2026년 7월부터 매일 쓰는 업무 시스템을 설계·개발·운영하고 있습니다.
 
