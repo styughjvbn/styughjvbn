@@ -4,6 +4,20 @@
 
 ## 👋 안녕하세요!    
 
+## 🌱 운영 중인 프로젝트
+
+### [sjw-space · 농장 관리 시스템](https://github.com/sjw-space)
+
+실제 농장에서 2026년 7월부터 매일 쓰는 업무 시스템을 설계·개발·운영하고 있습니다.
+
+- 판매 전표 267건, 경매 lot 673개, 작물 묶음 261개를 관리 (2026-12 기준)
+- 이력 보존, 수량·금액 정합성, 동시성 제어를 실제 PostgreSQL 테스트로 검증
+- 미니 PC 2대 k3s 클러스터에서 Argo CD 배포, Prometheus·Loki·Grafana 모니터링
+- 사진 기반 AI 전표 입력, 팩스 경매 결과 OCR, 비식별화 데모 자동 갱신
+
+<a href="https://github.com/sjw-space/green-house"><img src="https://img.shields.io/badge/green--house-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://green-house-demo.sjw-project.site/"><img src="https://img.shields.io/badge/데모-5FD97B?style=for-the-badge"></a>
+
 ## 🏅AWARDS
 1. **SSAFY 11기 우수 수료생 - 삼성전자 대표이사상(우수상)**     
 2024.12.19 from 삼성 청년 소프트웨어 아카데미
